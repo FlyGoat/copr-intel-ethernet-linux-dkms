@@ -189,6 +189,16 @@ def refresh(data, selected):
             continue
 
         release = latest_release(driver["upstream"])
+        # The IDPF 1.0.16 release points at release-v3.3, whose source says
+        # 1.0.17. The separate v1.0.16 tag matches the published version.
+        if (
+            driver["upstream"] == "intel/ethernet-linux-idpf"
+            and driver.get("source_type") == "tag-archive"
+            and release["tag_name"] == "release-v3.3"
+        ):
+            if tuple(map(int, driver["version"].split("."))) > (1, 0, 16):
+                continue
+            release = {"tag_name": "v1.0.16"}
         version, asset = source_asset(driver, release)
         sha256 = asset_sha256(asset)
 
