@@ -7,20 +7,20 @@
       "package": "ice-dkms",
       "spec": "ice-dkms.spec",
       "upstream": "intel/ethernet-linux-ice",
-      "version": "2.7.6",
-      "tag": "v2.7.6",
-      "asset": "ice-2.7.6.tar.gz",
-      "sha256": "dfb308deb11cd8e58ef6afc119192ad536b0d2dc45cbb257e66ba823c50f1283"
+      "version": "2.7.14",
+      "tag": "v2.7.14",
+      "asset": "ice-2.7.14.tar.gz",
+      "sha256": "4d02ac026fb47a404b8b2ffb54f6dad4f2b8c9b4ccfdf422b72873cef83abd35"
     },
     {
       "name": "iavf",
       "package": "iavf-dkms",
       "spec": "iavf-dkms.spec",
       "upstream": "intel/ethernet-linux-iavf",
-      "version": "4.13.78",
-      "tag": "v4.13.78",
-      "asset": "iavf-4.13.78.tar.gz",
-      "sha256": "9ce6f2923e01d5e004e95c07651c8aae68f9abe86864b8e4224b0331e49bc6ef"
+      "version": "4.13.82",
+      "tag": "v4.13.82",
+      "asset": "iavf-4.13.82.tar.gz",
+      "sha256": "e93f8a15f311b25575005b81a54324b2df2b7b005c06960f23948a73325684c7"
     },
     {
       "name": "idpf",
@@ -38,40 +38,40 @@
       "package": "i40e-dkms",
       "spec": "i40e-dkms.spec",
       "upstream": "intel/ethernet-linux-i40e",
-      "version": "2.30.83",
-      "tag": "v2.30.83",
-      "asset": "i40e-2.30.83.tar.gz",
-      "sha256": "ef4ee4addef344cbe7452a3a8cf9be95258f7d21a791ce0f44720ac6645b043b"
+      "version": "2.30.87",
+      "tag": "v2.30.87",
+      "asset": "i40e-2.30.87.tar.gz",
+      "sha256": "bd3fe5a11cf1fe6441ca39122b57e690c1ad9441445f16c41c046f3783ee41cc"
     },
     {
       "name": "ixgbe",
       "package": "ixgbe-dkms",
       "spec": "ixgbe-dkms.spec",
       "upstream": "intel/ethernet-linux-ixgbe",
-      "version": "6.5.9",
-      "tag": "v6.5.9",
-      "asset": "ixgbe-6.5.9.tar.gz",
-      "sha256": "c32c9c80e8dbb0cb9c82bdd0133ae5033c710cce79942196b1251927a5e25f7c"
+      "version": "6.5.13",
+      "tag": "v6.5.13",
+      "asset": "ixgbe-6.5.13.tar.gz",
+      "sha256": "78e64a9aba2911329f6626550d526c05facef871304ddee9a4c9fcd05b782885"
     },
     {
       "name": "ixgbevf",
       "package": "ixgbevf-dkms",
       "spec": "ixgbevf-dkms.spec",
       "upstream": "intel/ethernet-linux-ixgbevf",
-      "version": "5.3.87",
-      "tag": "v5.3.87",
-      "asset": "ixgbevf-5.3.87.tar.gz",
-      "sha256": "3f9039643b74e367ca58ba43db2736bfbe7f620c5e0fc0e1a03ac77060ac6bd1"
+      "version": "5.3.91",
+      "tag": "v5.3.91",
+      "asset": "ixgbevf-5.3.91.tar.gz",
+      "sha256": "525468a6fdc8a23012726ccf72290113c496d1f3b270dcb144fae8f830f1d627"
     },
     {
       "name": "igb",
       "package": "igb-dkms",
       "spec": "igb-dkms.spec",
       "upstream": "intel/ethernet-linux-igb",
-      "version": "5.20.93",
-      "tag": "v5.20.93",
-      "asset": "igb-5.20.93.tar.gz",
-      "sha256": "90761fe2f7a53d45b23a4cc69c875fab0f8889535d0fcbcc92bd4c0e4e763c1f"
+      "version": "5.20.99",
+      "tag": "v5.20.99",
+      "asset": "igb-5.20.99.tar.gz",
+      "sha256": "8a0229522638d3dfa076b62fea95a3309e755a06fb61dc99bce2763e4637d5f2"
     }
   ]
 }
