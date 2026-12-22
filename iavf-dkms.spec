@@ -3,7 +3,7 @@
 %global _disable_source_fetch 0
 
 Name:           iavf-dkms
-Version:        4.13.78
+Version:        4.13.82
 Release:        1%{?dist}
 Summary:        DKMS package for the Intel Ethernet Adaptive Virtual Function driver
 
@@ -66,6 +66,9 @@ EOF
 %{_usrsrc}/%{dkms_name}-%{version}/%{dkms_name}.7
 
 %changelog
+* Tue Dec 22 2026 FlyGoat <flygoat@users.noreply.github.com> - 4.13.82-1
+- Update to upstream iavf 4.13.82.
+
 * Fri Oct 23 2026 FlyGoat <flygoat@users.noreply.github.com> - 4.13.78-1
 - Update to upstream iavf 4.13.78.
 
