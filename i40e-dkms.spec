@@ -3,7 +3,7 @@
 %global _disable_source_fetch 0
 
 Name:           i40e-dkms
-Version:        2.30.83
+Version:        2.30.87
 Release:        1%{?dist}
 Summary:        DKMS package for the Intel 40-10 Gigabit Ethernet driver
 
@@ -65,6 +65,9 @@ EOF
 %{_usrsrc}/%{dkms_name}-%{version}/%{dkms_name}.7
 
 %changelog
+* Sat Dec 26 2026 FlyGoat <flygoat@users.noreply.github.com> - 2.30.87-1
+- Update to upstream i40e 2.30.87.
+
 * Fri Oct 23 2026 FlyGoat <flygoat@users.noreply.github.com> - 2.30.83-1
 - Update to upstream i40e 2.30.83.
 
